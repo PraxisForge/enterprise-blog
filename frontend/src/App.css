@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #242424; /* Keeps the nice dark grey */
+  color: white;
+  width: 100%;
+  display: block; /* <--- This fixes the "stuck on left" issue */
+}
+
+#root {
+  width: 100%;
+}
